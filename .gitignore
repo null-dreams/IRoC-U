@@ -1,0 +1,6 @@
+# Python virtual environment files
+venv/
+.venv/
+env/
+.env/
+asc_env/
