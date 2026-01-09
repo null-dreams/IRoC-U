@@ -4,3 +4,13 @@ venv/
 env/
 .env/
 asc_env/
+
+# Build Files
+build/
+install/
+
+# Logs
+log/
+
+# Models
+*.pt

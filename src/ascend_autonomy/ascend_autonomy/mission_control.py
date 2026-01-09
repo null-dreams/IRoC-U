@@ -25,7 +25,7 @@ class State:
 
 class MissionControl(Node):
     def __init__(self):
-        super.__init__('mission_control')
+        super().__init__('mission_control')
 
         # --- CONFIGURATION PARAMETERS ---
         self.target_alt = 3.0

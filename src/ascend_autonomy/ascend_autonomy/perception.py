@@ -12,7 +12,7 @@ from ultralytics import YOLO
 
 class PerceptionNode(Node):
     def __init__(self):
-        super.__init__('perception_node')
+        super().__init__('perception_node')
 
         self.declare_parameter('model_path', 'yolov8n.pt')
         self.declare_parameter('confidence_threshold', 0.65)
